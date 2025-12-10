@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First html page</title>
+
+    <!-- Internal styling -->
+    <style>
+        h1 { 
+            padding: 20px;
+            border: 1px solid;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+<body>
+
+<header>
+    <h1 style="color: #687AB6; background: #FCF6D9;">
+        Welcome to Saintgits
+    </h1>
+</header>
+
+<nav>
+<ul>
+    
+     <li><a href="#">Home</a></li>
+     <li><a href="#">Project</a><br></li>
+     <li><a href="#">Contact us</a></li>
+   
+</ul>
+</nav>
+<br>
+<h2 class="sub-text">Programme</h2>
+<h3>Divisions</h3>
+<h3>Student</h3>
+<h3>Staff</h3>
+<h3>Contact</h3>
+<br>
+<p>HI THERE</p>
+<br>
+<main>
+
+    <h2 class="sub-text">Important HTML Tags</h2>
+
+    <article>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit...
+
+        <ul>
+            <li>header</li>
+            <li>footer</li>
+            <li>nav</li>
+        </ul>
+
+        <ol>
+            <li>aside</li>
+            <li>main</li>
+            <li>figure</li>
+            <li>article</li>
+        </ol>
+
+        <section>
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYaLOCjyabXT2IT0MdbKr4_d_kqARuIPlKgA&s" alt="">
+                <figcaption>Coconut</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <figure>
+                <img src="images/coconut.jpg" alt="">
+                <figcaption>Karikku</figcaption>
+            </figure>
+        </section>
+
+    </article>
+
+    <article>
+        <h2>Useful links</h2>
+
+        <section>
+            <ul>
+                <li><a href="https://www.google.com/" target="_blank">Google home page</a></li>
+                <li><a href="https://www.amazon.com/" target="_blank">Amazon home page</a></li>
+
+                <li>
+                    <a href="https://flipkart.com" target="_blank">
+                        <img src="https://th.bing.com/th/id/R.4bac05a9ce07560aca9d622843671027?rik=%2b4Rv%2fj2sIQxvTA&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fflipkart-logo-vector-png-flipkart-vector-logo-720.png&ehk=UQOUJuhKTKWPF8DCsfvm%2fzGsIxnrn19sP8LfIqyTdy4%3d&risl=&pid=ImgRaw&r=0"
+                        alt="Flipkart" width="300">
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </article>
+
+    <article>
+        <form>
+            <h3>Registration Form</h3>
+
+            <!-- NAME -->
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+            </div>
+
+            <!-- EMAIL -->
+            <div>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <!-- PASSWORD -->
+            <div>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <!-- PHONE -->
+            <div>
+                <br>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" pattern="[0-9]{10}" placeholder="1234567890" required>
+            </div>
+
+            <!-- DEPARTMENT -->
+            <div>
+                <br>
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                    <option value="">-- Choose an option --</option>
+                    <option value="CS">Computer Science</option>
+                    <option value="ECE">Electronics and Communication</option>
+                    <option value="ECS">Electronics and Computer Science</option>
+                    <option value="RB">Robotics and Automation</option>
+                </select>
+            </div>
+
+            <!-- GENDER -->
+            <fieldset>
+                <legend>Gender</legend>
+
+                <p>
+                    <input type="radio" id="male" name="gender" value="m">
+                    <label for="male">Male</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="female" name="gender" value="f">
+                    <label for="female">Female</label>
+                </p>
+            </fieldset>
+
+            <div>
+                <br>
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+    </article>
+
+</main>
+
+</body>
+</html>
